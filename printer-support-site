@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Printer Support Services</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin:0; background:#f5f7fa; color:#222;}
+        header {background:#1f3c88; color:white; padding:20px; text-align:center;}
+        nav {background:#162a5c; padding:10px; text-align:center;}
+        nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+        section {padding:40px; max-width:1000px; margin:auto;}
+        .card {background:white; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.05); margin-bottom:20px;}
+        .services {display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+        footer {background:#1f3c88; color:white; text-align:center; padding:15px;}
+        button {background:#1f3c88; color:white; border:none; padding:12px 20px; border-radius:6px; cursor:pointer;}
+        input, textarea {width:100%; padding:10px; margin:8px 0; border-radius:5px; border:1px solid #ccc;}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Printer Support Center</h1>
+    <p>Fast • Reliable • Affordable Printer Solutions</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#brands">Supported Brands</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <div class="card">
+        <h2>Professional Printer Support</h2>
+        <p>We provide expert support for all printer issues including installation, setup, troubleshooting, wireless configuration, driver installation, ink problems, and hardware errors. Our certified technicians are available to help you 24/7.</p>
+        <button>Call for Support</button>
+    </div>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">Printer Installation & Setup</div>
+        <div class="card">Wireless Printer Configuration</div>
+        <div class="card">Driver Installation & Updates</div>
+        <div class="card">Error Fixing & Troubleshooting</div>
+        <div class="card">Ink & Cartridge Issues</div>
+        <div class="card">Network Printer Support</div>
+    </div>
+</section>
+
+<section id="brands">
+    <h2>Supported Printer Brands</h2>
+    <div class="services">
+        <div class="card">HP Printers</div>
+        <div class="card">Canon Printers</div>
+        <div class="card">Epson Printers</div>
+        <div class="card">Brother Printers</div>
+        <div class="card">Samsung Printers</div>
+        <div class="card">Lexmark Printers</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Support</h2>
+    <div class="card">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Printer Brand">
+            <textarea rows="4" placeholder="Describe your problem"></textarea>
+            <button type="submit">Submit Request</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Printer Support Center | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
